@@ -1,0 +1,6 @@
+interface:
+  display_name: "Class Design"
+  short_description: "Decide what kind of class to run and plan it as a timed run sheet"
+  default_prompt: "Use $class-design to help me plan my next class."
+policy:
+  allow_implicit_invocation: true
