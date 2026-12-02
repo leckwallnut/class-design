@@ -4,7 +4,8 @@ An AI skill that helps a teacher decide what one class should be, then plans it
 as a timed run sheet. It is the planning side of
 [TeachVault](https://teachvault.vercel.app), a free collection of classroom
 games: when a class needs a game, it suggests one of TeachVault's, and when it
-doesn't, it says so.
+doesn't, it says so. TeachVault's [Plan a Class](https://teachvault.vercel.app/plan-a-class)
+page shows how it works, with the install request and an example request to copy.
 
 ## What it does
 
